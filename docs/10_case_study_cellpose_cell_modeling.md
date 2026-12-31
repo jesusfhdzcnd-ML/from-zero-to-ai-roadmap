@@ -1,4 +1,4 @@
-[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md)
+[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Next: Guide — Cloud VMs & Google Colab →](11_cloud_vms_and_google_colab.md)
 
 # Applied Case Study: Modeling Single Cells from Cellpose Outputs
 
@@ -280,4 +280,4 @@ What [`src/lab07_cellpose_single_cell_modeling.py`](../src/lab07_cellpose_single
 
 ---
 
-[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md)
+[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Next: Guide — Cloud VMs & Google Colab →](11_cloud_vms_and_google_colab.md)

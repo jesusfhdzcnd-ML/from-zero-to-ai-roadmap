@@ -77,6 +77,8 @@ That workflow is how strong practitioners think.
 
 You do not need a GPU or a paid cloud account to complete Modules 00–07 (and the core of Module 08). Any modern laptop with 8 GB of RAM is more than enough.
 
+> **Prefer a zero-setup cloud VM or need a GPU?** See our dedicated guide **[Managing Virtual Machines & Google Colab (Free & Google AI Pro)](11_cloud_vms_and_google_colab.md)** — covering Compute Units, T4/L4/A100 selection, Google Drive vs. local SSD speed, secrets, and automatic shutdown.
+
 ### Required Tools
 
 1. **Python 3.11+:** Download from [python.org](https://www.python.org/downloads/) (or install via [`uv`](https://docs.astral.sh/uv/)).

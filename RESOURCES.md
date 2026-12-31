@@ -60,6 +60,14 @@ There are thousands of tutorials online — most are repetitive noise. Below is 
 
 ---
 
+## Cloud VMs & Google Colab
+
+- **[Google Colab FAQ & Official Docs](https://research.google.com/colaboratory/faq.html)** *(Free)* — Authoritative reference on runtime limits, GPU access, Drive mounting, and resource policies.
+- **[Google Colab Paid Plans & Compute Units](https://colab.research.google.com/signup)** *(Reference)* — Live breakdown of tiers, Compute Units (including Google AI plan integration), and runtime features.
+- **[Linux Command Line & `tmux` Cheat Sheet](https://missing.csail.mit.edu/2020/shell-tools/)** *(Free, MIT)* — Fast foundation for graduating from Colab to standalone cloud Linux VMs (`ssh`, `tmux`, `rsync`, monitoring).
+
+---
+
 ## Bioimaging & Single-Cell Modeling (Cellpose Case Study)
 
 - **[Cellpose (Stringer et al., Nature Methods)](https://www.cellpose.org/)** *(Free, open source)* — Generalist deep learning model for cellular instance segmentation in 2D and 3D microscopy.
