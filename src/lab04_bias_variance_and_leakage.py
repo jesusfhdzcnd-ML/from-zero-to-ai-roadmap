@@ -48,6 +48,7 @@ def main() -> None:
 
     for d in degrees:
         ols = Pipeline([
+            ("pre_scale", StandardScaler()),
             ("poly", PolynomialFeatures(degree=d, include_bias=False)),
             ("scale", StandardScaler()),
             ("reg", LinearRegression()),
@@ -57,6 +58,7 @@ def main() -> None:
         val_mse.append(mean_squared_error(y_val, ols.predict(x_val[:, None])))
 
         ridge = Pipeline([
+            ("pre_scale", StandardScaler()),
             ("poly", PolynomialFeatures(degree=d, include_bias=False)),
             ("scale", StandardScaler()),
             ("reg", Ridge(alpha=0.1)),
@@ -74,6 +76,7 @@ def main() -> None:
     curves = {}
     for d in (1, best_deg, 12):
         pipe = Pipeline([
+            ("pre_scale", StandardScaler()),
             ("poly", PolynomialFeatures(degree=d, include_bias=False)),
             ("scale", StandardScaler()),
             ("reg", LinearRegression()),
