@@ -1,4 +1,4 @@
-[← Back to README](README.md)
+[← Back to README](README.md) | [Español](RESOURCES.es.md)
 
 # Curated Free & High-Signal Resources
 
@@ -89,4 +89,4 @@ There are thousands of tutorials online — most are repetitive noise. Below is 
 
 ---
 
-[← Back to README](README.md)
+[← Back to README](README.md) | [Español](RESOURCES.es.md)

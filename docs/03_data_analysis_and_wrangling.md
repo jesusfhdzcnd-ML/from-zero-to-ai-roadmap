@@ -1,4 +1,4 @@
-[← Module 02: Math for Data & ML](02_math_for_data_and_ml.md) | [README](../README.md) | [Next: Module 04 — Statistical Inference & A/B Testing →](04_statistical_thinking_and_experimentation.md)
+[← Module 02: Math for Data & ML](02_math_for_data_and_ml.md) | [README](../README.md) | [Next: Module 04 — Statistical Inference & A/B Testing →](04_statistical_thinking_and_experimentation.md) | [Español](es/03_data_analysis_and_wrangling.md)
 
 # Module 03: Data Analysis, Cleaning & Exploratory Data Analysis (EDA)
 
@@ -176,4 +176,4 @@ What [`src/lab02_eda_and_data_cleaning.py`](../src/lab02_eda_and_data_cleaning.p
 
 ---
 
-[← Module 02: Math for Data & ML](02_math_for_data_and_ml.md) | [README](../README.md) | [Next: Module 04 — Statistical Inference & A/B Testing →](04_statistical_thinking_and_experimentation.md)
+[← Module 02: Math for Data & ML](02_math_for_data_and_ml.md) | [README](../README.md) | [Next: Module 04 — Statistical Inference & A/B Testing →](04_statistical_thinking_and_experimentation.md) | [Español](es/03_data_analysis_and_wrangling.md)

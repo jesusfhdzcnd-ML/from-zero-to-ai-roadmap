@@ -1,0 +1,22 @@
+/* Understated academic handbook styling for From Zero to AI */
+.md-typeset img {
+  border-radius: 6px;
+  border: 1px solid rgba(29, 53, 87, 0.12);
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.md-typeset table:not([class]) th {
+  font-weight: 600;
+}
+
+.md-typeset blockquote {
+  border-left-color: #2a9d8f;
+}
+
+.md-typeset .arithmatex {
+  overflow-x: auto;
+}

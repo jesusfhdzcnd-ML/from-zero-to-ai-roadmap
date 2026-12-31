@@ -1,4 +1,4 @@
-[← Module 03: Data Analysis & EDA](03_data_analysis_and_wrangling.md) | [README](../README.md) | [Next: Module 05 — ML Foundations & Supervised Learning →](05_ml_foundations_and_supervised_learning.md)
+[← Module 03: Data Analysis & EDA](03_data_analysis_and_wrangling.md) | [README](../README.md) | [Next: Module 05 — ML Foundations & Supervised Learning →](05_ml_foundations_and_supervised_learning.md) | [Español](es/04_statistical_thinking_and_experimentation.md)
 
 # Module 04: Statistical Inference, A/B Testing & Causal Thinking
 
@@ -193,4 +193,4 @@ What [`src/lab03_ab_testing_and_statistics.py`](../src/lab03_ab_testing_and_stat
 
 ---
 
-[← Module 03: Data Analysis & EDA](03_data_analysis_and_wrangling.md) | [README](../README.md) | [Next: Module 05 — ML Foundations & Supervised Learning →](05_ml_foundations_and_supervised_learning.md)
+[← Module 03: Data Analysis & EDA](03_data_analysis_and_wrangling.md) | [README](../README.md) | [Next: Module 05 — ML Foundations & Supervised Learning →](05_ml_foundations_and_supervised_learning.md) | [Español](es/04_statistical_thinking_and_experimentation.md)

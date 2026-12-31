@@ -1,4 +1,4 @@
-[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Next: Case Study — Cellpose Single-Cell Modeling →](10_case_study_cellpose_cell_modeling.md)
+[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Next: Case Study — Cellpose Single-Cell Modeling →](10_case_study_cellpose_cell_modeling.md) | [Español](es/09_mlops_projects_and_career_roadmap.md)
 
 # Module 09: Production ML, Portfolio Capstones & Career Roadmap
 
@@ -116,4 +116,4 @@ Go build something real, measure it honestly, and share it with the world.
 
 ---
 
-[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Next: Case Study — Cellpose Single-Cell Modeling →](10_case_study_cellpose_cell_modeling.md)
+[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Next: Case Study — Cellpose Single-Cell Modeling →](10_case_study_cellpose_cell_modeling.md) | [Español](es/09_mlops_projects_and_career_roadmap.md)

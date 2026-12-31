@@ -1,4 +1,4 @@
-[← Case Study: Cellpose Single-Cell Modeling](10_case_study_cellpose_cell_modeling.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md)
+[← Case Study: Cellpose Single-Cell Modeling](10_case_study_cellpose_cell_modeling.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md) | [Español](es/11_cloud_vms_and_google_colab.md)
 
 # Practical Guide: Managing Virtual Machines & Google Colab (Free & Google AI Pro)
 
@@ -261,4 +261,4 @@ The great news: **every skill transfers 1-to-1**. Learn just **4 Linux VM comman
 
 ---
 
-[← Case Study: Cellpose Single-Cell Modeling](10_case_study_cellpose_cell_modeling.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md)
+[← Case Study: Cellpose Single-Cell Modeling](10_case_study_cellpose_cell_modeling.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md) | [Español](es/11_cloud_vms_and_google_colab.md)

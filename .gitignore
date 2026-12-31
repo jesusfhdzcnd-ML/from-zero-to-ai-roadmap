@@ -24,4 +24,9 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Note: outputs/*.png are intentionally tracked so GitHub README renders verified figures.
+# Note: outputs/*.png and assets/*.png are intentionally tracked so GitHub README renders figures.
+
+# MkDocs generated staging/build directories
+.site_docs/
+site/
+.venv_docs/

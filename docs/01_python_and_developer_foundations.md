@@ -1,4 +1,4 @@
-[← Start Here](00_why_data_and_ml_first.md) | [README](../README.md) | [Next: Module 01B — Databases & Data Types →](01b_databases_and_data_types.md)
+[← Start Here](00_why_data_and_ml_first.md) | [README](../README.md) | [Next: Module 01B — Databases & Data Types →](01b_databases_and_data_types.md) | [Español](es/01_python_and_developer_foundations.md)
 
 # Module 01: Python, SQL & Software Engineering Foundations
 
@@ -247,4 +247,4 @@ git log --oneline --graph --decorate -n 10
 
 ---
 
-[← Start Here](00_why_data_and_ml_first.md) | [README](../README.md) | [Next: Module 01B — Databases & Data Types →](01b_databases_and_data_types.md)
+[← Start Here](00_why_data_and_ml_first.md) | [README](../README.md) | [Next: Module 01B — Databases & Data Types →](01b_databases_and_data_types.md) | [Español](es/01_python_and_developer_foundations.md)

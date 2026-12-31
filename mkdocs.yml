@@ -1,0 +1,122 @@
+site_name: From Zero to AI
+site_description: A rigorous, from-scratch guide to data analysis, databases, classical machine learning, and modern AI (English & Spanish).
+site_author: Jesús F. Hernández Conde
+site_url: https://jesusfhdzcnd-ml.github.io/from-zero-to-ai-roadmap/
+repo_url: https://github.com/jesusfhdzcnd-ML/from-zero-to-ai-roadmap
+repo_name: jesusfhdzcnd-ML/from-zero-to-ai-roadmap
+copyright: Copyright (c) 2026 Jesús F. Hernández Conde
+
+docs_dir: .site_docs
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - navigation.tracking
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_css:
+  - site_config/extra.css
+
+extra_javascript:
+  - site_config/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: es
+          name: Español
+          build: true
+          site_name: De Cero a IA
+          nav_translations:
+            Home: Inicio
+            Start Here: Empieza aquí
+            "Phase 1: Foundations": "Fase 1: Fundamentos"
+            "01. Python, SQL & Git": "01. Python, SQL y Git"
+            "01B. Databases & Data Types": "01B. Bases de datos y tipos de datos"
+            "02. Math for Data & ML": "02. Matemáticas para datos y ML"
+            "Phase 2: Data & Statistics": "Fase 2: Datos y estadística"
+            "03. Data Analysis & EDA": "03. Análisis de datos y EDA"
+            "04. Statistics & A/B Testing": "04. Estadística y pruebas A/B"
+            "Phase 3: Classical ML": "Fase 3: Machine Learning clásico"
+            "05. ML Foundations": "05. Fundamentos de ML"
+            "06. Ensembles & Evaluation": "06. Ensambles y evaluación"
+            "07. Unsupervised Learning": "07. Aprendizaje no supervisado"
+            "Phase 4: Modern AI & Production": "Fase 4: IA moderna y producción"
+            "08. Bridge to Deep Learning & AI": "08. Puente a Deep Learning e IA"
+            "09. MLOps & Portfolio": "09. MLOps y portafolio"
+            "Case Studies & Guides": "Casos de estudio y guías"
+            "Cellpose Single-Cell Modeling": "Modelado celular con Cellpose"
+            "Cloud VMs & Google Colab": "Máquinas virtuales y Google Colab"
+            Resources: Recursos
+
+nav:
+  - Home: index.md
+  - Start Here: 00_why_data_and_ml_first.md
+  - "Phase 1: Foundations":
+      - "01. Python, SQL & Git": 01_python_and_developer_foundations.md
+      - "01B. Databases & Data Types": 01b_databases_and_data_types.md
+      - "02. Math for Data & ML": 02_math_for_data_and_ml.md
+  - "Phase 2: Data & Statistics":
+      - "03. Data Analysis & EDA": 03_data_analysis_and_wrangling.md
+      - "04. Statistics & A/B Testing": 04_statistical_thinking_and_experimentation.md
+  - "Phase 3: Classical ML":
+      - "05. ML Foundations": 05_ml_foundations_and_supervised_learning.md
+      - "06. Ensembles & Evaluation": 06_ensembles_feature_engineering_and_evaluation.md
+      - "07. Unsupervised Learning": 07_unsupervised_learning_and_dimensionality.md
+  - "Phase 4: Modern AI & Production":
+      - "08. Bridge to Deep Learning & AI": 08_bridge_to_deep_learning_and_modern_ai.md
+      - "09. MLOps & Portfolio": 09_mlops_projects_and_career_roadmap.md
+  - "Case Studies & Guides":
+      - "Cellpose Single-Cell Modeling": 10_case_study_cellpose_cell_modeling.md
+      - "Cloud VMs & Google Colab": 11_cloud_vms_and_google_colab.md
+  - Resources: resources.md

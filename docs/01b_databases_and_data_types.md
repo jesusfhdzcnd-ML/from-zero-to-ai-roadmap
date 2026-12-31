@@ -1,4 +1,4 @@
-[← Module 01: Python, SQL & Dev](01_python_and_developer_foundations.md) | [README](../README.md) | [Next: Module 02 — Math for Data & ML →](02_math_for_data_and_ml.md)
+[← Module 01: Python, SQL & Dev](01_python_and_developer_foundations.md) | [README](../README.md) | [Next: Module 02 — Math for Data & ML →](02_math_for_data_and_ml.md) | [Español](es/01b_databases_and_data_types.md)
 
 # Module 01B: Databases, Storage Architectures & Rigorous Taxonomy of Data Types
 
@@ -263,4 +263,4 @@ What [`src/lab08_databases_data_types_and_pit_joins.py`](../src/lab08_databases_
 
 ---
 
-[← Module 01: Python, SQL & Dev](01_python_and_developer_foundations.md) | [README](../README.md) | [Next: Module 02 — Math for Data & ML →](02_math_for_data_and_ml.md)
+[← Module 01: Python, SQL & Dev](01_python_and_developer_foundations.md) | [README](../README.md) | [Next: Module 02 — Math for Data & ML →](02_math_for_data_and_ml.md) | [Español](es/01b_databases_and_data_types.md)

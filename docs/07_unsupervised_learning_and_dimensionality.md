@@ -1,4 +1,4 @@
-[← Module 06: Feature Engineering, Ensembles & Evaluation](06_ensembles_feature_engineering_and_evaluation.md) | [README](../README.md) | [Next: Module 08 — Bridge to Deep Learning & Modern AI →](08_bridge_to_deep_learning_and_modern_ai.md)
+[← Module 06: Feature Engineering, Ensembles & Evaluation](06_ensembles_feature_engineering_and_evaluation.md) | [README](../README.md) | [Next: Module 08 — Bridge to Deep Learning & Modern AI →](08_bridge_to_deep_learning_and_modern_ai.md) | [Español](es/07_unsupervised_learning_and_dimensionality.md)
 
 # Module 07: Unsupervised Learning, Dimensionality Reduction & Anomaly Detection
 
@@ -114,4 +114,4 @@ What [`src/lab06_unsupervised_and_mlp_from_scratch.py`](../src/lab06_unsupervise
 
 ---
 
-[← Module 06: Feature Engineering, Ensembles & Evaluation](06_ensembles_feature_engineering_and_evaluation.md) | [README](../README.md) | [Next: Module 08 — Bridge to Deep Learning & Modern AI →](08_bridge_to_deep_learning_and_modern_ai.md)
+[← Module 06: Feature Engineering, Ensembles & Evaluation](06_ensembles_feature_engineering_and_evaluation.md) | [README](../README.md) | [Next: Module 08 — Bridge to Deep Learning & Modern AI →](08_bridge_to_deep_learning_and_modern_ai.md) | [Español](es/07_unsupervised_learning_and_dimensionality.md)

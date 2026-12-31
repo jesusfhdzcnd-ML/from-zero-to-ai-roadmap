@@ -1,4 +1,4 @@
-[← Module 05: ML Foundations & Supervised Learning](05_ml_foundations_and_supervised_learning.md) | [README](../README.md) | [Next: Module 07 — Unsupervised Learning & Dimensionality →](07_unsupervised_learning_and_dimensionality.md)
+[← Module 05: ML Foundations & Supervised Learning](05_ml_foundations_and_supervised_learning.md) | [README](../README.md) | [Next: Module 07 — Unsupervised Learning & Dimensionality →](07_unsupervised_learning_and_dimensionality.md) | [Español](es/06_ensembles_feature_engineering_and_evaluation.md)
 
 # Module 06: Feature Engineering, Ensembles & Rigorous Evaluation
 
@@ -168,4 +168,4 @@ What [`src/lab05_classification_ensembles_calibration.py`](../src/lab05_classifi
 
 ---
 
-[← Module 05: ML Foundations & Supervised Learning](05_ml_foundations_and_supervised_learning.md) | [README](../README.md) | [Next: Module 07 — Unsupervised Learning & Dimensionality →](07_unsupervised_learning_and_dimensionality.md)
+[← Module 05: ML Foundations & Supervised Learning](05_ml_foundations_and_supervised_learning.md) | [README](../README.md) | [Next: Module 07 — Unsupervised Learning & Dimensionality →](07_unsupervised_learning_and_dimensionality.md) | [Español](es/06_ensembles_feature_engineering_and_evaluation.md)

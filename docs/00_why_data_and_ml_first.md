@@ -1,4 +1,4 @@
-[← Back to README](../README.md) | **Start Here** | [Next: Module 01 — Python, SQL & Dev Foundations →](01_python_and_developer_foundations.md)
+[← Back to README](../README.md) | **Start Here** | [Next: Module 01 — Python, SQL & Dev Foundations →](01_python_and_developer_foundations.md) | [Español](es/00_why_data_and_ml_first.md)
 
 # Start Here: Why Entering AI Begins with Data Analysis & Classical Machine Learning
 
@@ -163,4 +163,4 @@ Every module in this guide follows the same repeatable loop:
 
 ---
 
-[← Back to README](../README.md) | **Start Here** | [Next: Module 01 — Python, SQL & Dev Foundations →](01_python_and_developer_foundations.md)
+[← Back to README](../README.md) | **Start Here** | [Next: Module 01 — Python, SQL & Dev Foundations →](01_python_and_developer_foundations.md) | [Español](es/00_why_data_and_ml_first.md)

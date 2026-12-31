@@ -1,6 +1,8 @@
-[← Module 04: Statistical Inference & A/B Testing](04_statistical_thinking_and_experimentation.md) | [README](../README.md) | [Next: Module 06 — Feature Engineering, Ensembles & Evaluation →](06_ensembles_feature_engineering_and_evaluation.md)
+[← Module 04: Statistical Inference & A/B Testing](04_statistical_thinking_and_experimentation.md) | [README](../README.md) | [Next: Module 06 — Feature Engineering, Ensembles & Evaluation →](06_ensembles_feature_engineering_and_evaluation.md) | [Español](es/05_ml_foundations_and_supervised_learning.md)
 
 # Module 05: Classical Machine Learning Foundations & Core Algorithms
+
+![Editorial illustration: convex loss contours with gradient descent path and bias-variance curves](../assets/illustration_ml_foundations.png)
 
 Now that you understand database contracts, data types, statistical inference, and geometry, this module builds the **formal foundation of Machine Learning** — from statistical learning theory and exact bias–variance algebra to the optimization objectives of core classical algorithms and a master matrix connecting every **data type** (Module 01B) to the right **loss, split, and model family**.
 
@@ -217,4 +219,4 @@ What [`src/lab04_bias_variance_and_leakage.py`](../src/lab04_bias_variance_and_l
 
 ---
 
-[← Module 04: Statistical Inference & A/B Testing](04_statistical_thinking_and_experimentation.md) | [README](../README.md) | [Next: Module 06 — Feature Engineering, Ensembles & Evaluation →](06_ensembles_feature_engineering_and_evaluation.md)
+[← Module 04: Statistical Inference & A/B Testing](04_statistical_thinking_and_experimentation.md) | [README](../README.md) | [Next: Module 06 — Feature Engineering, Ensembles & Evaluation →](06_ensembles_feature_engineering_and_evaluation.md) | [Español](es/05_ml_foundations_and_supervised_learning.md)

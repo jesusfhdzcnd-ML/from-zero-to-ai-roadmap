@@ -1,4 +1,4 @@
-[← Module 07: Unsupervised Learning & Dimensionality](07_unsupervised_learning_and_dimensionality.md) | [README](../README.md) | [Next: Module 09 — Production ML, Capstones & Career →](09_mlops_projects_and_career_roadmap.md)
+[← Module 07: Unsupervised Learning & Dimensionality](07_unsupervised_learning_and_dimensionality.md) | [README](../README.md) | [Next: Module 09 — Production ML, Capstones & Career →](09_mlops_projects_and_career_roadmap.md) | [Español](es/08_bridge_to_deep_learning_and_modern_ai.md)
 
 # Module 08: The Bridge to Deep Learning, Transformers & Modern AI
 
@@ -143,4 +143,4 @@ Part B of [`src/lab06_unsupervised_and_mlp_from_scratch.py`](../src/lab06_unsupe
 
 ---
 
-[← Module 07: Unsupervised Learning & Dimensionality](07_unsupervised_learning_and_dimensionality.md) | [README](../README.md) | [Next: Module 09 — Production ML, Capstones & Career →](09_mlops_projects_and_career_roadmap.md)
+[← Module 07: Unsupervised Learning & Dimensionality](07_unsupervised_learning_and_dimensionality.md) | [README](../README.md) | [Next: Module 09 — Production ML, Capstones & Career →](09_mlops_projects_and_career_roadmap.md) | [Español](es/08_bridge_to_deep_learning_and_modern_ai.md)

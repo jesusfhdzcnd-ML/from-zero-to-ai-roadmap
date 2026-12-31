@@ -1,6 +1,8 @@
-[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Next: Guide — Cloud VMs & Google Colab →](11_cloud_vms_and_google_colab.md)
+[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Next: Guide — Cloud VMs & Google Colab →](11_cloud_vms_and_google_colab.md) | [Español](es/10_case_study_cellpose_cell_modeling.md)
 
 # Applied Case Study: Modeling Single Cells from Cellpose Outputs
+
+![Editorial illustration: microscopy cell silhouettes transitioning into geometric ellipses, spatial graph, and scatter clusters](../assets/illustration_cellpose_pipeline.png)
 
 > **Why this case study is here:** Many learners come to AI from biology, microscopy, physics, or biomedical engineering. **Cellpose** gives you gorgeous cell segmentation masks — *and then what?* Turning those masks into trustworthy scientific conclusions is a textbook demonstration of why **Data Analysis, QC, Statistics, and Classical ML** matter more than chasing bigger neural networks.
 
@@ -280,4 +282,4 @@ What [`src/lab07_cellpose_single_cell_modeling.py`](../src/lab07_cellpose_single
 
 ---
 
-[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Next: Guide — Cloud VMs & Google Colab →](11_cloud_vms_and_google_colab.md)
+[← Module 09: MLOps, Capstones & Career](09_mlops_projects_and_career_roadmap.md) | [README](../README.md) | [Next: Guide — Cloud VMs & Google Colab →](11_cloud_vms_and_google_colab.md) | [Español](es/10_case_study_cellpose_cell_modeling.md)
