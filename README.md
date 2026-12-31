@@ -8,7 +8,7 @@
 
 A **comprehensive, no-hype, from-scratch roadmap** to breaking into Artificial Intelligence the right way — by mastering **Python, SQL, Math, Data Analysis, Statistical Thinking, and Classical Machine Learning** *before* jumping into Deep Learning, Transformers, and LLMs.
 
-> **Why this repo exists:** Whenever someone asks *"How do I get into AI?"*, they are usually handed a list of flashy LLM demos. That skips the foundation. Real AI engineering rests on understanding messy data, uncertainty, generalization, leakage, calibration, and rigorous evaluation. This repository teaches the entire stack cleanly in plain English — backed by **10 in-depth study modules** and **6 verified, runnable Python labs**.
+> **Why this repo exists:** Whenever someone asks *"How do I get into AI?"*, they are usually handed a list of flashy LLM demos. That skips the foundation. Real AI engineering rests on understanding messy data, uncertainty, generalization, leakage, calibration, and rigorous evaluation. This repository teaches the entire stack cleanly in plain English — backed by **10 core study modules, 1 applied bioimaging case study, and 7 verified, runnable Python labs**.
 
 ---
 
@@ -47,6 +47,10 @@ Every figure below is generated reproducibly by [`scripts/run_all.py`](scripts/r
 | ![Imbalanced Ensembles, Calibration & Profit Threshold](outputs/lab05_ensembles_calibration.png) | ![PCA, K-Means vs DBSCAN & MLP from Scratch](outputs/lab06_unsupervised_and_mlp.png) |
 | *Leak-free `ColumnTransformer` pipelines at 5% prevalence: ROC vs. PR-AUC, reliability diagrams, and cost-optimal thresholds.* | *PCA scree plot, DBSCAN vs. K-Means on two moons, and a **pure-NumPy MLP trained via manual backprop** (`>92%` test accuracy).* |
 
+| Lab 07 — Cellpose Single-Cell Modeling (Applied Case Study) | |
+| :---: | :---: |
+| ![Cellpose Single-Cell Modeling, QC & Slide-Leakage Audit](outputs/lab07_cellpose_cell_modeling.png) | **From Cellpose Masks to Validated Biology**<br/><br/>*Integer label masks → morphology/intensity/`cKDTree` table, automated border & debris QC, slide-level leakage proof (`StratifiedGroupKFold`), and per-slide MAD normalization restoring cross-slide generalization.*<br/><br/>[Read the Case Study →](docs/10_case_study_cellpose_cell_modeling.md) |
+
 ---
 
 ## Complete Curriculum (Modules 00–09)
@@ -65,6 +69,7 @@ Start at Module 00 and work sequentially. Every module includes intuition, math 
 | **07. Unsupervised Learning** | [`docs/07_unsupervised_learning_and_dimensionality.md`](docs/07_unsupervised_learning_and_dimensionality.md) | Curse of dimensionality, PCA, t-SNE/UMAP warnings, K-Means, DBSCAN, Isolation Forest | [`lab06`](src/lab06_unsupervised_and_mlp_from_scratch.py) |
 | **08. Bridge to Modern AI** | [`docs/08_bridge_to_deep_learning_and_modern_ai.md`](docs/08_bridge_to_deep_learning_and_modern_ai.md) | Classical ML vs. DL, MLPs & backprop, AdamW, Transformers, embeddings, RAG & LLM evals | [`lab06`](src/lab06_unsupervised_and_mlp_from_scratch.py) |
 | **09. MLOps & Career** | [`docs/09_mlops_projects_and_career_roadmap.md`](docs/09_mlops_projects_and_career_roadmap.md) | Production habits, FastAPI/Docker, **6 Capstone blueprints**, GitHub & interview prep | — |
+| **Case Study: Cellpose** | [`docs/10_case_study_cellpose_cell_modeling.md`](docs/10_case_study_cellpose_cell_modeling.md) | Single-cell feature extraction from Cellpose masks, QC, batch norm, slide leakage, spatial & temporal modeling | [`lab07`](src/lab07_cellpose_single_cell_modeling.py) |
 
 Looking for the best external books, free courses, and datasets? See **[`RESOURCES.md`](RESOURCES.md)**.
 
@@ -81,7 +86,7 @@ Assuming **8–12 hours/week** (70% building & coding, 30% reading):
 
 ---
 
-## Quickstart (Run All 6 Verified Labs Locally)
+## Quickstart (Run All 7 Verified Labs Locally)
 
 No GPU required — every lab runs offline in seconds on a standard laptop.
 
@@ -97,7 +102,7 @@ source .venv/bin/activate        # Windows PowerShell: .\.venv\Scripts\Activate.
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 
-# Run all 6 verified labs and regenerate figures in outputs/
+# Run all 7 verified labs and regenerate figures in outputs/
 MPLBACKEND=Agg python scripts/run_all.py
 # Windows PowerShell: $env:MPLBACKEND="Agg"; python scripts/run_all.py
 ```
@@ -108,9 +113,9 @@ MPLBACKEND=Agg python scripts/run_all.py
 
 ```text
 from-zero-to-ai-roadmap/
-├── .github/workflows/verify.yml   # Automated CI executing all 6 labs on Python 3.12
-├── docs/                          # 10 comprehensive English curriculum modules (00–09)
-├── src/                           # 6 self-contained Python labs with assertions (see src/README.md)
+├── .github/workflows/verify.yml   # Automated CI executing all 7 labs on Python 3.12
+├── docs/                          # 10 core English modules (00–09) + Cellpose applied case study
+├── src/                           # 7 self-contained Python labs with assertions (see src/README.md)
 ├── outputs/                       # High-DPI verified figures generated by scripts/run_all.py
 ├── scripts/run_all.py             # Master runner validating exit codes and output figures
 ├── RESOURCES.md                   # Curated free books, courses, visualizers & datasets

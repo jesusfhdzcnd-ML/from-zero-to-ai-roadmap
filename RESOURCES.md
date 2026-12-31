@@ -60,6 +60,15 @@ There are thousands of tutorials online — most are repetitive noise. Below is 
 
 ---
 
+## Bioimaging & Single-Cell Modeling (Cellpose Case Study)
+
+- **[Cellpose (Stringer et al., Nature Methods)](https://www.cellpose.org/)** *(Free, open source)* — Generalist deep learning model for cellular instance segmentation in 2D and 3D microscopy.
+- **[scikit-image `regionprops_table`](https://scikit-image.org/docs/stable/api/skimage.measure.html#skimage.measure.regionprops_table)** *(Free docs)* — Standard Python tool for extracting morphology and fluorescence intensity tables from integer label masks.
+- **[CellProfiler](https://cellprofiler.org/)** *(Free, open source)* — Widely used bioimage analysis software and inspiration for morphological profiling workflows.
+- **[Broad Bioimage Benchmark Collection (BBBC)](https://bbbc.broadinstitute.org/)** *(Free public datasets)* — Annotated microscopy image sets ideal for testing segmentation, QC, and group-aware single-cell models.
+
+---
+
 ## High-Signal Public Datasets for Projects
 
 - **[UCI Machine Learning Repository](https://archive.ics.uci.edu/)** — Classic clean & messy tabular benchmarks.

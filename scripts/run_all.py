@@ -19,6 +19,7 @@ EXPECTED_OUTPUTS = {
     "lab04_bias_variance_and_leakage.py": "lab04_bias_variance_leakage.png",
     "lab05_classification_ensembles_calibration.py": "lab05_ensembles_calibration.png",
     "lab06_unsupervised_and_mlp_from_scratch.py": "lab06_unsupervised_and_mlp.png",
+    "lab07_cellpose_single_cell_modeling.py": "lab07_cellpose_cell_modeling.png",
 }
 
 

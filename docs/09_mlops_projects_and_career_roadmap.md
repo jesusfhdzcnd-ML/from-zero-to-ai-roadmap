@@ -1,4 +1,4 @@
-[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md)
+[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Next: Case Study — Cellpose Single-Cell Modeling →](10_case_study_cellpose_cell_modeling.md)
 
 # Module 09: Production ML, Portfolio Capstones & Career Roadmap
 
@@ -63,6 +63,8 @@ You do not need Kubernetes to think like a production ML engineer. Start with th
 - **Must include:** Chunking & cosine-similarity retrieval, a golden eval set of 50+ Q&A pairs, separate **retrieval metrics (`Recall@k`)** and **answer faithfulness/correctness metrics**, and a **paired comparison** of at least two iterations (e.g., naive chunking vs. hybrid BM25 + dense retrieval).
 - **Standout factor:** Publish the eval table showing **exact failures before and after** each change — zero hand-wavy demos!
 
+> **Optional Scientific / Bioimaging Capstone Track:** Interested in applying these exact skills to microscopy data? Check out the applied walkthrough **[Case Study: Modeling Single Cells from Cellpose Outputs](10_case_study_cellpose_cell_modeling.md)** and its offline runnable lab [`src/lab07_cellpose_single_cell_modeling.py`](../src/lab07_cellpose_single_cell_modeling.py).
+
 ---
 
 ## 3. Making Your GitHub Portfolio Stand Out
@@ -114,4 +116,4 @@ Go build something real, measure it honestly, and share it with the world.
 
 ---
 
-[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Curated Resources →](../RESOURCES.md)
+[← Module 08: Bridge to Deep Learning & Modern AI](08_bridge_to_deep_learning_and_modern_ai.md) | [README](../README.md) | [Next: Case Study — Cellpose Single-Cell Modeling →](10_case_study_cellpose_cell_modeling.md)
