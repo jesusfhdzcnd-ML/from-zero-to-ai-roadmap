@@ -13,10 +13,12 @@ There are thousands of tutorials online — most are repetitive noise. Below is 
 - **[CS50's Introduction to Programming with Python (Harvard)](https://cs50.harvard.edu/python/)** *(Free)* — Rigorous, problem-set driven, builds real coding muscle.
 - **[The Missing Semester of Your CS Education (MIT)](https://missing.csail.mit.edu/)** *(Free)* — Terminal, Git, debugging, and developer habits most bootcamps skip.
 
-### SQL
+### SQL & Database Engineering
 - **[SQLBolt](https://sqlbolt.com/)** *(Free, interactive)* — Fastest way to build muscle memory for core queries and joins.
 - **[Select Star SQL](https://selectstarsql.com/)** *(Free, interactive)* — Teaches analytical thinking with real datasets instead of toy trivia.
-- **[DuckDB Documentation](https://duckdb.org/docs/)** *(Free)* — Run blazing-fast analytical SQL directly on local CSV/Parquet files inside Python!
+- **[DuckDB Documentation](https://duckdb.org/docs/)** *(Free)* — Run blazing-fast analytical SQL and `ASOF` joins directly on local CSV/Parquet files inside Python!
+- **[Designing Data-Intensive Applications (Martin Kleppmann)](https://dataintensive.net/)** *(Book)* — The definitive engineering book on storage engines, indexes, replication, ACID/isolation levels, and OLTP vs. OLAP.
+- **[CMU 15-445/645: Intro to Database Systems](https://15445.courses.cs.cmu.edu/)** *(Free lectures)* — Rigorous university deep dive into B-trees, buffer pools, query optimization, and concurrency control.
 
 ### Math for Data & ML
 - **[3Blue1Brown — Essence of Linear Algebra & Calculus](https://www.3blue1brown.com/)** *(Free videos)* — Unbeatable geometric intuition. Watch before diving into equations.
@@ -40,6 +42,7 @@ There are thousands of tutorials online — most are repetitive noise. Below is 
 ## Phase 3: Classical Machine Learning & Ensembles
 
 - **[An Introduction to Statistical Learning — Python Edition (ISLP)](https://www.statlearning.com/)** *(Free PDF + labs)* — **The #1 textbook for Modules 05–07.** Clear theory without drowning in proofs.
+- **[The Elements of Statistical Learning (Hastie, Tibshirani, Friedman)](https://hastie.su.domains/ElemStatLearn/)** *(Free PDF)* — The rigorous graduate-level companion when you want complete proofs of Bayes risk, bias–variance, kernels, and boosting.
 - **[scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)** *(Free)* — One of the best-written technical docs in software engineering. Read the sections on Pipelines, Metrics, Cross-Validation, and Calibration!
 - **[Hands-On Machine Learning with Scikit-Learn, Keras & PyTorch (Aurélien Géron)](https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/)** *(Book)* — Incredible end-to-end applied ML reference.
 - **[Fast.ai — Introduction to Machine Learning for Coders](https://course.fast.ai/)** *(Free)* — Practical top-down insights on Random Forests, validation, and feature importance.

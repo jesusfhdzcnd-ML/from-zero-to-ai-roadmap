@@ -1,4 +1,4 @@
-[← Module 01: Python, SQL & Dev](01_python_and_developer_foundations.md) | [README](../README.md) | [Next: Module 03 — Data Analysis & EDA →](03_data_analysis_and_wrangling.md)
+[← Module 01B: Databases & Data Types](01b_databases_and_data_types.md) | [README](../README.md) | [Next: Module 03 — Data Analysis & EDA →](03_data_analysis_and_wrangling.md)
 
 # Module 02: Essential Mathematics for Data & Machine Learning
 
@@ -230,4 +230,4 @@ What [`src/lab01_math_gradient_descent.py`](../src/lab01_math_gradient_descent.p
 
 ---
 
-[← Module 01: Python, SQL & Dev](01_python_and_developer_foundations.md) | [README](../README.md) | [Next: Module 03 — Data Analysis & EDA →](03_data_analysis_and_wrangling.md)
+[← Module 01B: Databases & Data Types](01b_databases_and_data_types.md) | [README](../README.md) | [Next: Module 03 — Data Analysis & EDA →](03_data_analysis_and_wrangling.md)

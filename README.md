@@ -8,7 +8,7 @@
 
 A **comprehensive, no-hype, from-scratch roadmap** to breaking into Artificial Intelligence the right way — by mastering **Python, SQL, Math, Data Analysis, Statistical Thinking, and Classical Machine Learning** *before* jumping into Deep Learning, Transformers, and LLMs.
 
-> **Why this repo exists:** Whenever someone asks *"How do I get into AI?"*, they are usually handed a list of flashy LLM demos. That skips the foundation. Real AI engineering rests on understanding messy data, uncertainty, generalization, leakage, calibration, and rigorous evaluation. This repository teaches the entire stack cleanly in plain English — backed by **10 core study modules, 2 practical guides & case studies, and 7 verified, runnable Python labs**.
+> **Why this repo exists:** Whenever someone asks *"How do I get into AI?"*, they are usually handed a list of flashy LLM demos. That skips the foundation. Real AI engineering rests on understanding messy data, uncertainty, generalization, leakage, calibration, and rigorous evaluation. This repository teaches the entire stack cleanly in plain English — backed by **11 core study modules, 2 practical guides & case studies, and 8 verified, runnable Python labs**.
 
 ---
 
@@ -47,9 +47,10 @@ Every figure below is generated reproducibly by [`scripts/run_all.py`](scripts/r
 | ![Imbalanced Ensembles, Calibration & Profit Threshold](outputs/lab05_ensembles_calibration.png) | ![PCA, K-Means vs DBSCAN & MLP from Scratch](outputs/lab06_unsupervised_and_mlp.png) |
 | *Leak-free `ColumnTransformer` pipelines at 5% prevalence: ROC vs. PR-AUC, reliability diagrams, and cost-optimal thresholds.* | *PCA scree plot, DBSCAN vs. K-Means on two moons, and a **pure-NumPy MLP trained via manual backprop** (`>92%` test accuracy).* |
 
-| Lab 07 — Cellpose Single-Cell Modeling (Applied Case Study) | |
+| Lab 07 — Cellpose Single-Cell Modeling (Case Study) | Lab 08 — SQL Integrity, PIT Joins & Data Types (01B, 05) |
 | :---: | :---: |
-| ![Cellpose Single-Cell Modeling, QC & Slide-Leakage Audit](outputs/lab07_cellpose_cell_modeling.png) | **From Cellpose Masks to Validated Biology**<br/><br/>*Integer label masks → morphology/intensity/`cKDTree` table, automated border & debris QC, slide-level leakage proof (`StratifiedGroupKFold`), and per-slide MAD normalization restoring cross-slide generalization.*<br/><br/>[Read the Case Study →](docs/10_case_study_cellpose_cell_modeling.md) |
+| ![Cellpose Single-Cell Modeling, QC & Slide-Leakage Audit](outputs/lab07_cellpose_cell_modeling.png) | ![Databases, Point-in-Time Joins & Data Type Traps](outputs/lab08_databases_pit_joins.png) |
+| *Mask → morphology/`cKDTree` table, border/debris QC, slide-leakage proof (`StratifiedGroupKFold`), and MAD normalization recovery.* | *SQL fan-out & `NULL` traps, leaky vs. Point-in-Time (`ASOF`) joins, cyclical midnight encoding, and compositional simplex spurious correlation.* |
 
 ---
 
@@ -61,10 +62,11 @@ Start at Module 00 and work sequentially. Every module includes intuition, math 
 | :--- | :--- | :--- | :--- |
 | **00. Start Here** | [`docs/00_why_data_and_ml_first.md`](docs/00_why_data_and_ml_first.md) | Why Data & ML come first, 7 beginner traps, environment setup, 24–32 week plan | — |
 | **01. Python, SQL & Git** | [`docs/01_python_and_developer_foundations.md`](docs/01_python_and_developer_foundations.md) | Python idioms, type hints, SQL joins/CTEs/window functions, Git hygiene | — |
+| **01B. Databases & Data Types** | [`docs/01b_databases_and_data_types.md`](docs/01b_databases_and_data_types.md) | OLTP/OLAP, ACID, 3NF/Star, NoSQL/Vector DBs, Parquet/Zarr, `ASOF` joins, **3-lens data type taxonomy** | [`lab08`](src/lab08_databases_data_types_and_pit_joins.py) |
 | **02. Essential Math** | [`docs/02_math_for_data_and_ml.md`](docs/02_math_for_data_and_ml.md) | Linear algebra, SVD, cosine similarity, gradients, Bayes, CLT, MLE vs. MAP | [`lab01`](src/lab01_math_gradient_descent.py) |
 | **03. Data Analysis & EDA** | [`docs/03_data_analysis_and_wrangling.md`](docs/03_data_analysis_and_wrangling.md) | NumPy broadcasting, Pandas, 6-point audit, MCAR/MAR/MNAR, outliers, Simpson's paradox | [`lab02`](src/lab02_eda_and_data_cleaning.py) |
 | **04. Statistics & A/B Tests** | [`docs/04_statistical_thinking_and_experimentation.md`](docs/04_statistical_thinking_and_experimentation.md) | CIs, bootstrap, p-values, power, peeking inflation, SRM, multiple testing, causal DAGs | [`lab03`](src/lab03_ab_testing_and_statistics.py) |
-| **05. ML Foundations** | [`docs/05_ml_foundations_and_supervised_learning.md`](docs/05_ml_foundations_and_supervised_learning.md) | Generalization, bias–variance, splits, **data leakage**, core supervised algorithms | [`lab01`](src/lab01_math_gradient_descent.py), [`lab04`](src/lab04_bias_variance_and_leakage.py) |
+| **05. ML Foundations** | [`docs/05_ml_foundations_and_supervised_learning.md`](docs/05_ml_foundations_and_supervised_learning.md) | Bayes risk, ERM/SRM, exact bias–variance derivation, convex objectives, leakage & **Data-Type → Model matrix** | [`lab01`](src/lab01_math_gradient_descent.py), [`lab04`](src/lab04_bias_variance_and_leakage.py), [`lab08`](src/lab08_databases_data_types_and_pit_joins.py) |
 | **06. Ensembles & Evaluation** | [`docs/06_ensembles_feature_engineering_and_evaluation.md`](docs/06_ensembles_feature_engineering_and_evaluation.md) | Feature engineering, `Pipeline`, Random Forest, GBDTs, PR-AUC, calibration, thresholding | [`lab05`](src/lab05_classification_ensembles_calibration.py) |
 | **07. Unsupervised Learning** | [`docs/07_unsupervised_learning_and_dimensionality.md`](docs/07_unsupervised_learning_and_dimensionality.md) | Curse of dimensionality, PCA, t-SNE/UMAP warnings, K-Means, DBSCAN, Isolation Forest | [`lab06`](src/lab06_unsupervised_and_mlp_from_scratch.py) |
 | **08. Bridge to Modern AI** | [`docs/08_bridge_to_deep_learning_and_modern_ai.md`](docs/08_bridge_to_deep_learning_and_modern_ai.md) | Classical ML vs. DL, MLPs & backprop, AdamW, Transformers, embeddings, RAG & LLM evals | [`lab06`](src/lab06_unsupervised_and_mlp_from_scratch.py) |
@@ -87,7 +89,7 @@ Assuming **8–12 hours/week** (70% building & coding, 30% reading):
 
 ---
 
-## Quickstart (Run All 7 Verified Labs Locally)
+## Quickstart (Run All 8 Verified Labs Locally)
 
 No GPU required — every lab runs offline in seconds on a standard laptop.
 
@@ -103,7 +105,7 @@ source .venv/bin/activate        # Windows PowerShell: .\.venv\Scripts\Activate.
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 
-# Run all 7 verified labs and regenerate figures in outputs/
+# Run all 8 verified labs and regenerate figures in outputs/
 MPLBACKEND=Agg python scripts/run_all.py
 # Windows PowerShell: $env:MPLBACKEND="Agg"; python scripts/run_all.py
 ```
@@ -114,9 +116,9 @@ MPLBACKEND=Agg python scripts/run_all.py
 
 ```text
 from-zero-to-ai-roadmap/
-├── .github/workflows/verify.yml   # Automated CI executing all 7 labs on Python 3.12
-├── docs/                          # 10 core modules (00–09) + Cellpose case study + Cloud VMs & Colab guide
-├── src/                           # 7 self-contained Python labs with assertions (see src/README.md)
+├── .github/workflows/verify.yml   # Automated CI executing all 8 labs on Python 3.12
+├── docs/                          # 11 core modules (00–09 + 01B) + Cellpose case study + Colab VMs guide
+├── src/                           # 8 self-contained Python labs with assertions (see src/README.md)
 ├── outputs/                       # High-DPI verified figures generated by scripts/run_all.py
 ├── scripts/run_all.py             # Master runner validating exit codes and output figures
 ├── RESOURCES.md                   # Curated free books, courses, visualizers & datasets

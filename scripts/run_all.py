@@ -20,6 +20,7 @@ EXPECTED_OUTPUTS = {
     "lab05_classification_ensembles_calibration.py": "lab05_ensembles_calibration.png",
     "lab06_unsupervised_and_mlp_from_scratch.py": "lab06_unsupervised_and_mlp.png",
     "lab07_cellpose_single_cell_modeling.py": "lab07_cellpose_cell_modeling.png",
+    "lab08_databases_data_types_and_pit_joins.py": "lab08_databases_pit_joins.png",
 }
 
 
