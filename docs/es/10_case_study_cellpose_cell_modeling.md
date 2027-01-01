@@ -100,6 +100,21 @@ def extract_cells_from_fov(
 
 Convierte siempre píxeles a unidades físicas ($\mu\text{m}$, $\mu\text{m}^2$) si mezclas aumentos u objetivos.
 
+### 3.1 Más allá de escalares: reconstrucción de contornos y LOCO-EFA
+
+Métricas escalares como `area`, `eccentricity` y `circularity` son rápidas e interpretables, pero dos formas muy distintas —un óvalo liso frente a una célula con tres prolongaciones— pueden compartir casi el mismo valor. Cuando importa la geometría fina del borde, conviene extraer el **contorno cerrado** de cada máscara de Cellpose (por ejemplo con `cv2.findContours` en OpenCV) y analizarlo en el dominio de frecuencias:
+
+1. **Análisis Elíptico de Fourier (EFA):** parametriza el contorno $(x(t), y(t))$ por longitud de arco $t \in [0, T)$ y descompone ambas coordenadas en una serie de Fourier truncada de $K$ armónicos:
+   $$x(t) = a_0 + \sum_{k=1}^K \left(a_k \cos\frac{2\pi k t}{T} + b_k \sin\frac{2\pi k t}{T}\right), \qquad y(t) = c_0 + \sum_{k=1}^K \left(c_k \cos\frac{2\pi k t}{T} + d_k \sin\frac{2\pi k t}{T}\right)$$
+   Los armónicos bajos capturan la forma global; los altos reconstruyen lóbulos y protrusiones finas.
+2. **LOCO-EFA (*Lobe Contribution Elliptic Fourier Analysis*, Sánchez-Corrales et al., *Development* 2018):** transforma los armónicos elípticos en **contribuciones lobulares $L_n$ invariantes a traslación, rotación y punto inicial de trazado**:
+   - $L_1$ refleja la escala elíptica global.
+   - $L_2$ mide elongación / simetría bilateral.
+   - $L_3, L_4, \dots$ cuantifican asimetrías de tres, cuatro o más lóbulos (blebs, pseudópodos, morfología compleja).
+3. **Integración con ML clásico:** añadir $L_1, \dots, L_K$ a la tabla de `regionprops` genera un vector de tamaño fijo listo para **PCA, UMAP, clustering o GBDTs**, preservando información morfológica que los escalares simples pierden.
+
+> **Para añadir una figura real anonimizada:** el repositorio incluye [`scripts/render_real_cellpose_example.py`](../../scripts/render_real_cellpose_example.py), que recibe un archivo `*_seg.npy` de Cellpose o un par `--image` + `--mask`, ejecuta QC de bordes y restos, calcula variables morfológicas y armónicos radiales de Fourier, genera una figura de 3 paneles e imprime una tabla Markdown lista para insertar aquí.
+
 ---
 
 ## 4. Control de calidad y normalización por lámina

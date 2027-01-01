@@ -18,7 +18,9 @@ En la práctica eso se nota rápido. Cuando un modelo falla, sobreajusta, filtra
 
 Este repositorio reúne **11 módulos base, 2 guías aplicadas y 8 laboratorios ejecutables en Python** (todos verificados con aserciones automáticas en CI), disponibles de forma paralela en **inglés y español** dentro del mismo repositorio y también como [libro web bilingüe](https://jesusfhdzcnd-ml.github.io/from-zero-to-ai-roadmap/es/) con buscador y navegación por fases.
 
-— Jesús F. Hernández Conde
+— **Jesús F. Hernández Conde**  
+Físico (FCFM, UANL) con formación en ciencias computacionales y tecnologías de la información, trabajando en evaluación de modelos de IA, cómputo científico, visión por computadora y análisis de bioimagen (Cellpose, OpenCV, LOCO-EFA).  
+[Portafolio](https://jesusfhdzcnd-ml.github.io/) | [GitHub](https://github.com/jesusfhdzcnd-ML) | [LinkedIn](https://www.linkedin.com/in/jes%C3%BAs-faustino-hernandez-conde-46aa81288)
 
 ---
 

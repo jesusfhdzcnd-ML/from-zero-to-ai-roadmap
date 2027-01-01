@@ -62,6 +62,18 @@ extra_javascript:
   - site_config/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/jesusfhdzcnd-ML
+      name: GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/jes%C3%BAs-faustino-hernandez-conde-46aa81288
+      name: LinkedIn
+    - icon: fontawesome/solid/globe
+      link: https://jesusfhdzcnd-ml.github.io/
+      name: Portfolio
+
 plugins:
   - search
   - i18n:

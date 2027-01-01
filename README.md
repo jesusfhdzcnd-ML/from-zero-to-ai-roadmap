@@ -18,7 +18,9 @@ In practice that catches up with you quickly. When a model overfits, leaks futur
 
 This repository brings together **11 core modules, 2 applied guides, and 8 runnable Python labs** (verified by assertions in CI), maintained side by side in **English and Spanish**, and also published as a [bilingual web handbook](https://jesusfhdzcnd-ml.github.io/from-zero-to-ai-roadmap/) with search and sidebar navigation.
 
-— Jesús F. Hernández Conde
+— **Jesús F. Hernández Conde**  
+Physicist (FCFM, UANL) with training in computer science and information technology, working across AI model evaluation, scientific computing, computer vision, and bioimage analysis (Cellpose, OpenCV, LOCO-EFA).  
+[Portfolio](https://jesusfhdzcnd-ml.github.io/) | [GitHub](https://github.com/jesusfhdzcnd-ML) | [LinkedIn](https://www.linkedin.com/in/jes%C3%BAs-faustino-hernandez-conde-46aa81288)
 
 ---
 

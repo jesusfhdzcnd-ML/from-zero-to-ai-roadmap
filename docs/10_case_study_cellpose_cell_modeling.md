@@ -148,6 +148,21 @@ def extract_cells_from_fov(
 
 > **Always convert pixels to physical units ($\mu\text{m}$, $\mu\text{m}^2$)** if your dataset mixes objectives or magnifications! A cell photographed at 40× looks 4× larger in pixel area than the exact same cell at 20×.
 
+### 3.3 Beyond Scalar Shape Metrics: Contour Reconstruction & LOCO-EFA
+
+Scalar descriptors such as `area`, `eccentricity`, and `circularity` are fast and interpretable, but two very different cell shapes — say, a smooth oval and a cell forming three protrusions — can share identical area and circularity. When subtle boundary geometry matters, extract the **closed cell contour** from each Cellpose mask (for example with OpenCV's `cv2.findContours`) and describe it in frequency space:
+
+1. **Elliptic Fourier Analysis (EFA):** Parameterize the closed contour $(x(t), y(t))$ by arc length $t \in [0, T)$ and expand both coordinates as a truncated Fourier series of harmonics $k = 1, \dots, K$:
+   $$x(t) = a_0 + \sum_{k=1}^K \left(a_k \cos\frac{2\pi k t}{T} + b_k \sin\frac{2\pi k t}{T}\right), \qquad y(t) = c_0 + \sum_{k=1}^K \left(c_k \cos\frac{2\pi k t}{T} + d_k \sin\frac{2\pi k t}{T}\right)$$
+   Each harmonic contributes a rotating ellipse; low harmonics capture coarse shape, while higher harmonics reconstruct fine protrusions and ruffling.
+2. **LOCO-EFA (*Lobe Contribution Elliptic Fourier Analysis*, Sánchez-Corrales et al., *Development* 2018):** Standard EFA coefficients depend on cell rotation and contour starting point, and normalization ambiguities distort lobe interpretation. LOCO-EFA converts each elliptic harmonic into **translation-, rotation-, and starting-point-invariant lobe contributions $L_n$**:
+   - $L_1$ reflects the overall ellipse scale.
+   - $L_2$ measures elongation / bilateral (two-lobe) symmetry.
+   - $L_3, L_4, \dots$ quantify three-lobed, four-lobed, and higher-order boundary complexity (blebs, pseudopods, epithelial jigsaw lobes).
+3. **Why this plugs straight into Classical ML:** Appending $L_1, \dots, L_K$ to your `regionprops` table produces a fixed-length, interpretable, geometry-invariant feature vector ready for **PCA, UMAP, clustering, or GBDT classification** — often capturing morphological shifts that simple scalar metrics miss completely.
+
+> **Adding your own anonymized microscopy figure:** This repository includes a lightweight helper script, [`scripts/render_real_cellpose_example.py`](../scripts/render_real_cellpose_example.py), that takes either a Cellpose `*_seg.npy` archive or an `--image` + `--mask` pair, runs border/debris QC, computes `regionprops`-style metrics plus normalized radial Fourier contour harmonics, renders a 3-panel figure, and prints a ready-to-paste Markdown summary table.
+
 ---
 
 ## 4. Stage 2: Single-Cell Quality Control (QC) & Batch Normalization
